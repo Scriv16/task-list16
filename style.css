@@ -1,0 +1,16 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+}
+
+input, button {
+    padding: 5px;
+    margin: 5px 0;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
